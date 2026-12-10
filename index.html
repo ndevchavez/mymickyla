@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A person that I could call a lifetime</title>
+  <meta name="description" content="A little world, made for Mickyla Jamelle.">
+  <meta name="theme-color" content="#F8F0DF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BB%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="site/fonts/cormorant-garamond-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="site/fonts/cormorant-garamond-normal-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/css/style.css">
+  <script>document.documentElement.className = 'js locked';</script>
+</head>
+<body>
+
+  <!-- Background layers (decorative, never interactive) -->
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="side-garden left" id="garden-left" aria-hidden="true"><div class="grass"></div></div>
+  <div class="side-garden right" id="garden-right" aria-hidden="true"><div class="grass"></div></div>
+
+  <!-- ============ A · THE OPENING ============ -->
+  <section class="opening" id="opening" role="dialog" aria-modal="true" aria-labelledby="opening-title">
+    <div class="opening-inner">
+      <img class="opening-sprout" id="opening-sprout" alt="" width="56" height="56">
+      <h1 class="opening-title" id="opening-title">A person that I could call <em>a lifetime.</em></h1>
+      <p class="opening-sub">I made something small, but filled with everything my heart wants to tell you.</p>
+      <p class="opening-for hand">For Mickyla Jamelle ♡</p>
+      <button class="btn btn-primary" id="enter-btn" type="button">Enter my little world</button>
+      <label class="music-opt">
+        <input type="checkbox" id="music-opt" checked>
+        <span class="music-opt-box" aria-hidden="true"></span>
+        <span>Play our song while you wander</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <header class="site-nav" id="site-nav">
+    <a class="brand" href="#home" aria-label="Back to the beginning">
+      <span class="brand-heart" aria-hidden="true"></span><span class="brand-text">M · J</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#memories">My only one</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#letter">Letter</a></li>
+        <li><a href="#song">Song</a></li>
+        <li><a href="#promise">Promise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ B · THE HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal">Happy 1st Monthsary</p>
+          <h2 class="hero-title reveal" id="hero-title" tabindex="-1" style="--rd:.1s">To my favorite person.</h2>
+          <p class="hero-name reveal" style="--rd:.25s">Mickyla Jamelle</p>
+          <p class="hero-line reveal" style="--rd:.4s">If I could choose a place to bloom, it would always be beside you.</p>
+          <a class="scroll-cue reveal" href="#memories" style="--rd:.6s">
+            <span>scroll softly</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero-photo reveal from-right" style="--rd:.3s">
+          <figure class="polaroid tape" style="--tilt:2deg">
+            <!-- asset/picture on the first photo -->
+            <button class="ph-btn" type="button" data-lb data-group="hero" data-full="site/img/hero-01-lg.jpg" data-caption="A beauty that I can call mine">
+              <img src="site/img/hero-01.jpg" width="793" height="900" alt="Mickyla smiling by a painted bridge railing, with palm trees behind her" fetchpriority="high">
+            </button>
+            <figcaption>a beauty that I can call mine</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="hero-garden" id="hero-garden" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ C · OUR LITTLE MEMORIES ============ -->
+    <section class="section memories" id="memories" aria-labelledby="memories-title">
+      <div class="section-head">
+        <p class="eyebrow reveal">chapter 01</p>
+        <h2 class="section-title reveal" id="memories-title">My only one</h2>
+        <p class="section-lede reveal">A few of my favorite frames — of you, and of us.</p>
+      </div>
+
+      <h3 class="sub-title reveal"><span class="hand">You,</span> in bloom</h3>
+      <div class="masonry">
+        <!-- Her photographs: asset/flower pics -->
+        <div class="ph-item reveal"><figure class="polaroid tape" style="--tilt:-1.6deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-04-lg.jpg" data-caption="Soft light, softer smile">
+            <img src="site/img/her-04.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Mickyla at night wearing a knitted headband">
+          </button><figcaption>soft light, softer smile</figcaption></figure></div>
+
+        <div class="ph-item reveal" style="--rd:.08s"><figure class="polaroid" style="--tilt:1.2deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-02-lg.jpg" data-caption="That little wave">
+            <img src="site/img/her-02.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Close-up of Mickyla smiling and waving">
+          </button><figcaption>that little wave</figcaption></figure></div>
+
+        <div class="ph-item reveal" style="--rd:.16s"><figure class="polaroid" style="--tilt:-.8deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-01-lg.jpg" data-caption="Standing tall among the trees">
+            <img src="site/img/her-01.jpg" width="541" height="900" loading="lazy" decoding="async" alt="Mickyla standing on a rock among the trees">
+          </button><figcaption>standing tall among the trees</figcaption></figure></div>
+
+        <div class="ph-item reveal"><figure class="polaroid tape" style="--tilt:1.8deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-09-lg.jpg" data-caption="Golden, like a sunflower">
+            <img src="site/img/her-09.jpg" width="900" height="675" loading="lazy" decoding="async" alt="Mickyla in a yellow top with a pearl hair clip">
+          </button><figcaption>golden, like a sunflower</figcaption></figure></div>
+
+        <div class="ph-item reveal" style="--rd:.08s"><figure class="polaroid" style="--tilt:-1.2deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-10-lg.jpg" data-caption="That look">
+            <img src="site/img/her-10.jpg" width="536" height="900" loading="lazy" decoding="async" alt="Selfie of Mickyla with her hair down">
+          </button><figcaption>that look</figcaption></figure></div>
+
+        <div class="ph-item reveal" style="--rd:.16s"><figure class="polaroid" style="--tilt:.9deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-06-lg.jpg" data-caption="Effortlessly you">
+            <img src="site/img/her-06.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Full-length photo of Mickyla in a white top and jeans">
+          </button><figcaption>effortlessly you</figcaption></figure></div>
+
+        <div class="ph-item reveal"><figure class="polaroid" style="--tilt:-1.4deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-07-lg.jpg" data-caption="The smile I keep thinking about">
+            <img src="site/img/her-07.jpg" width="900" height="540" loading="lazy" decoding="async" alt="Close-up of Mickyla smiling">
+          </button><figcaption>the smile I keep thinking about</figcaption></figure></div>
+
+        <div class="ph-item reveal" style="--rd:.08s"><figure class="polaroid tape" style="--tilt:1.5deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-08-lg.jpg" data-caption="Dedicated, always">
+            <img src="site/img/her-08.jpg" width="553" height="900" loading="lazy" decoding="async" alt="Mickyla smiling, wearing a lanyard">
+          </button><figcaption>dedicated, always</figcaption></figure></div>
+
+        <div class="ph-item reveal" style="--rd:.16s"><figure class="polaroid" style="--tilt:-.6deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-05-lg.jpg" data-caption="Framed in pink, as you should be">
+            <img src="site/img/her-05.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Mickyla in glasses inside a pink polka-dot frame">
+          </button><figcaption>framed in pink, as you should be</figcaption></figure></div>
+
+        <div class="ph-item reveal"><figure class="polaroid" style="--tilt:1.1deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-11-lg.jpg" data-caption="Talented, and so effortlessly extraordinary">
+            <img src="site/img/her-11.jpg" width="535" height="900" loading="lazy" decoding="async" alt="Mickyla smiling in her uniform">
+          </button><figcaption>so effortlessly extraordinary</figcaption></figure></div>
+
+        <!-- asset/added photo (+ the earlier hero photo) -->
+        <div class="ph-item reveal"><figure class="polaroid" style="--tilt:-1.3deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/her-03-lg.jpg" data-caption="You, by the sea">
+            <img src="site/img/her-03.jpg" width="596" height="900" loading="lazy" decoding="async" alt="Mickyla standing on the rocks by the sea, smiling">
+          </button><figcaption>you, by the sea</figcaption></figure></div>
+        <div class="ph-item reveal" style="--rd:.08s"><figure class="polaroid tape" style="--tilt:1.6deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-01-lg.jpg" data-caption="Those eyes">
+            <img src="site/img/new-01.jpg" width="510" height="841" loading="lazy" decoding="async" alt="Close-up selfie of Mickyla in a black top">
+          </button><figcaption>those eyes</figcaption></figure></div>
+        <div class="ph-item reveal" style="--rd:.16s"><figure class="polaroid" style="--tilt:-.7deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-03-lg.jpg" data-caption="Pretty in cream and lace">
+            <img src="site/img/new-03.jpg" width="674" height="900" loading="lazy" decoding="async" alt="Mickyla in a lace top and jeans, hands in her hair, in front of wooden benches">
+          </button><figcaption>pretty in cream and lace</figcaption></figure></div>
+        <div class="ph-item reveal"><figure class="polaroid" style="--tilt:1.2deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-06-lg.jpg" data-caption="Lavender light">
+            <img src="site/img/new-06.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Mickyla in glasses, lit by soft purple light">
+          </button><figcaption>lavender light</figcaption></figure></div>
+        <div class="ph-item reveal" style="--rd:.08s"><figure class="polaroid tape" style="--tilt:-1.7deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-05-lg.jpg" data-caption="Waiting by the door">
+            <img src="site/img/new-05.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Mickyla leaning by a wooden door">
+          </button><figcaption>waiting by the door</figcaption></figure></div>
+        <div class="ph-item reveal" style="--rd:.16s"><figure class="polaroid" style="--tilt:.8deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-02-lg.jpg" data-caption="Sleepy, still lovely">
+            <img src="site/img/new-02.jpg" width="528" height="900" loading="lazy" decoding="async" alt="Close-up selfie of Mickyla lying down">
+          </button><figcaption>sleepy, still lovely</figcaption></figure></div>
+        <div class="ph-item reveal"><figure class="polaroid" style="--tilt:-1deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-07-lg.jpg" data-caption="Behind the camera">
+            <img src="site/img/new-07.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Mickyla holding a camera up to her face in a gym">
+          </button><figcaption>behind the camera</figcaption></figure></div>
+        <div class="ph-item reveal" style="--rd:.08s"><figure class="polaroid tape" style="--tilt:1.4deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-09-lg.jpg" data-caption="Hat on, heart stolen">
+            <img src="site/img/new-09.jpg" width="672" height="900" loading="lazy" decoding="async" alt="Mickyla in a wide-brimmed hat sitting on wooden benches">
+          </button><figcaption>hat on, heart stolen</figcaption></figure></div>
+        <div class="ph-item reveal" style="--rd:.16s"><figure class="polaroid" style="--tilt:-.5deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-04-lg.jpg" data-caption="Every angle, my favorite">
+            <img src="site/img/new-04.jpg" width="674" height="900" loading="lazy" decoding="async" alt="Mickyla standing in front of wooden benches">
+          </button><figcaption>every angle, my favorite</figcaption></figure></div>
+        <div class="ph-item reveal"><figure class="polaroid" style="--tilt:1.1deg">
+          <button class="ph-btn" type="button" data-lb data-group="her" data-full="site/img/new-08-lg.jpg" data-caption="Same day, another favorite">
+            <img src="site/img/new-08.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Mickyla leaning on a sink counter by a mirror">
+          </button><figcaption>same day, another favorite</figcaption></figure></div>
+      </div>
+
+      <h3 class="sub-title reveal"><span class="hand">Us,</span> so far</h3>
+      <p class="reel-hint reveal">swipe or drag — slowly, like a page</p>
+      <div class="reel-wrap reveal" data-reel>
+        <button class="reel-btn reel-prev" type="button" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="reel" tabindex="0" aria-label="Photos of us. Use the arrow keys to move.">
+          <!-- asset/picture with frame + asset/picture -->
+          <figure class="reel-item polaroid">
+            <button class="ph-btn" type="button" data-lb data-group="us" data-full="site/img/us-01-lg.jpg" data-caption="Us, in matching smiles">
+              <img src="site/img/us-01.jpg" width="900" height="735" decoding="async" draggable="false" alt="The two of us smiling together against a pink wall">
+            </button><figcaption>us, in matching smiles</figcaption></figure>
+          <figure class="reel-item polaroid">
+            <button class="ph-btn" type="button" data-lb data-group="us" data-full="site/img/us-02-lg.jpg" data-caption="Doodles, sparkles, and us">
+              <img src="site/img/us-02.jpg" width="900" height="675" decoding="async" draggable="false" alt="A selfie of the two of us decorated with doodles">
+            </button><figcaption>doodles, sparkles, and us</figcaption></figure>
+          <figure class="reel-item polaroid">
+            <button class="ph-btn" type="button" data-lb data-group="us" data-full="site/img/us-03-lg.jpg" data-caption="A collage of little moments">
+              <img src="site/img/us-03.jpg" width="506" height="900" decoding="async" draggable="false" alt="A collage of photos of the two of us and small keepsakes">
+            </button><figcaption>a collage of little moments</figcaption></figure>
+          <figure class="reel-item polaroid">
+            <button class="ph-btn" type="button" data-lb data-group="us" data-full="site/img/moment-01-lg.jpg" data-caption="You, mid-text, mid-smile">
+              <img src="site/img/moment-01.jpg" width="669" height="900" decoding="async" draggable="false" alt="Mickyla smiling at her phone in a café">
+            </button><figcaption>you, mid-text, mid-smile</figcaption></figure>
+          <figure class="reel-item polaroid">
+            <button class="ph-btn" type="button" data-lb data-group="us" data-full="site/img/moment-02-lg.jpg" data-caption="Movie night, over a call">
+              <img src="site/img/moment-02.jpg" width="900" height="675" decoding="async" draggable="false" alt="A show being shared on a video call">
+            </button><figcaption>movie night, over a call</figcaption></figure>
+          <figure class="reel-item polaroid">
+            <button class="ph-btn" type="button" data-lb data-group="us" data-full="site/img/moment-04-lg.jpg" data-caption="Our photo strip and a little crochet friend">
+              <img src="site/img/moment-04.jpg" width="675" height="900" decoding="async" draggable="false" alt="A photo strip and a small crochet doll tucked in a bag">
+            </button><figcaption>keepsakes I carry with me</figcaption></figure>
+        </div>
+        <button class="reel-btn reel-next" type="button" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="reel-dots" role="group" aria-label="Choose a photo"></div>
+      </div>
+      <p class="more-soon reveal"><img class="more-sprout" alt="" width="28" height="28"><span>and more coming soon…</span></p>
+    </section>
+
+    <!-- ============ D · IT ALL STARTED WITH YOU ============ -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="section-head">
+        <p class="eyebrow reveal">chapter 02</p>
+        <h2 class="section-title reveal" id="story-title">It all started with a glance.</h2>
+      </div>
+
+      <!-- ✎ EDITABLE: the story chapters below are written from your letter.
+           Change any wording freely; keep the <li> structure. -->
+      <ol class="timeline">
+        <li class="tl-item reveal from-left">
+          <span class="tl-seed" aria-hidden="true"></span>
+          <p class="tl-num">01 — a glance</p>
+          <p>It started on an ordinary day. You were walking with your friends, and somehow, out of everyone, you were the one my eyes found. I couldn’t look away, and I couldn’t explain why.</p>
+        </li>
+        <li class="tl-item reveal from-right">
+          <span class="tl-seed" aria-hidden="true"></span>
+          <p class="tl-num">02 — hello!!</p>
+          <p>Then came the simplest word. One silly little cat, one “Hello!!” — and without knowing it, we had started something.</p>
+          <figure class="polaroid tl-photo" style="--tilt:-2deg">
+            <button class="ph-btn" type="button" data-lb data-group="cat" data-full="site/img/hello-cat-lg.jpg" data-caption="It all started with this hello cat">
+              <img src="site/img/hello-cat.jpg" width="638" height="480" loading="lazy" decoding="async" alt="A cat sticker waving and saying Hello!!">
+            </button><figcaption>it all started with this</figcaption></figure>
+        </li>
+        <li class="tl-item reveal from-left">
+          <span class="tl-seed" aria-hidden="true"></span>
+          <p class="tl-num">03 — the first meeting</p>
+          <p>When we finally met, I kept asking myself how someone could be this beautiful, talented, dedicated, and so effortlessly extraordinary. Somewhere in that thought, a quieter one followed: <em>perhaps, you are the one.</em></p>
+        </li>
+        <li class="tl-item reveal from-right">
+          <span class="tl-seed" aria-hidden="true"></span>
+          <p class="tl-num">04 — the little things</p>
+          <p>Our dates. Our everyday conversations. The tiny exchanges that might look ordinary to anyone else. I kept noticing the little things about you, learning your ways, and every one of them made me want to stay.</p>
+        </li>
+        <li class="tl-item reveal from-left">
+          <span class="tl-seed bloom" aria-hidden="true"></span>
+          <p class="tl-num">05 — not a beginning</p>
+          <p>People might call this the start of a love story. I’d rather not call it a beginning, because beginnings remind us of endings. I’d call it what it is: <span class="hand big">a lifetime of choosing you.</span></p>
+        </li>
+      </ol>
+      <p class="more-soon reveal"><img class="more-sprout" alt="" width="28" height="28"><span>and more coming soon…</span></p>
+    </section>
+
+    <!-- ============ E · MY LETTER TO YOU ============ -->
+    <section class="section letter-sec" id="letter" aria-labelledby="letter-title">
+      <div class="section-head">
+        <p class="eyebrow reveal">chapter 03</p>
+        <h2 class="section-title reveal" id="letter-title">My letter to you</h2>
+      </div>
+
+      <div class="letter-stage" id="letter-stage">
+        <div class="env-wrap"><div class="env-inner">
+          <div class="envelope reveal" aria-hidden="true">
+            <div class="env-back"></div>
+            <div class="env-paper"><span>for you</span></div>
+            <div class="env-front"></div>
+            <div class="env-flap"></div>
+            <div class="env-seal">♡</div>
+          </div>
+          <button class="btn btn-primary open-letter reveal" id="open-letter" type="button" aria-expanded="false" aria-controls="letter-paper">Open the letter</button>
+        </div></div>
+
+        <div class="letter-wrap"><div class="letter-inner">
+          <!-- ✎ LETTER: copied word for word from asset/letter for her/lettter.txt.
+               To change it, edit the paragraphs inside <article> below. -->
+          <article class="paper" id="letter-paper" aria-label="Letter to Mickyla">
+            <img class="paper-stamp" id="paper-stamp" alt="" width="64" height="64">
+            <p class="greet">To my Mickyla Jamelle,</p>
+            <p>It all started when I first saw you walking with your friends. Somehow, you were the one who caught my attention. My eyes found their way to you, and there was a feeling I couldn't quite explain. I couldn't turn my gaze away, as if something had quietly drawn me toward you.</p>
+            <p>Mickyla, I couldn't help but think of one word: beauty.</p>
+            <p>Not just the kind of beauty you see with your eyes, but the kind that leaves you speechless. It is rare for me to call someone beautiful with such depth and certainty, but somehow, that word felt like it was meant for you.</p>
+            <p>It was as if you reached out without even knowing it and quietly stole my heart.</p>
+            <p>During our first meeting, I remember thinking to myself, <em>How can someone be this beautiful, talented, dedicated, and yet so effortlessly extraordinary? How can someone like this even exist?</em></p>
+            <p>And somewhere in those thoughts, I found myself thinking, perhaps, you are the one.</p>
+            <p>I know some people can say those words in an instant, but I want to be someone who proves them through time. Someone you can proudly call yours every day. Someone who will be grateful to call you his, not just today, but through all the ordinary and extraordinary days ahead.</p>
+            <p>I've been noticing the little things about you, learning your ways, and discovering more of who you are. Because even when I have gained your trust, I never want to stop giving you reasons to believe in my love.</p>
+            <p>Every song I listen to seems to yearn for you, and every prayer I whisper carries your name. Somehow, even in the quietest moments, my heart always finds its way back to you.</p>
+            <p>Maybe I am not a perfect man, and I may still have so much to learn, but I promise to be someone who will never try to destroy your walls. Rather, I want to understand them, respect them, and protect both you and the walls you've built around your heart. I don't want to force my way into places where I haven't been invited. I want to be someone you can feel safe with.</p>
+            <p>Let me put it this way: my beating heart belongs to you.</p>
+            <p>Our dates, our everyday conversations, the little moments we share, and even the simplest exchanges between us may seem ordinary to others, but they mean so much to me. Some might call these the beginnings of a love story, but I would rather not call it a beginning, because beginnings often remind us that things can eventually come to an end.</p>
+            <p>Instead, I want to call it a lifetime of choosing you.</p>
+            <p>I don't simply want to say that I want to be your last. <strong>I want to be part of your lifetime.</strong> I want to be with you until my very last breath, and if there are countless realms beyond this life, I would still hope to find you in every single one of them.</p>
+            <p>In a world where love can sometimes feel temporary, I want to choose something genuine with you. I want you, and only you. Through every road I take, every chapter I encounter, and every version of myself I become, I hope to keep finding my way back to you.</p>
+            <p>Because if life gives me countless roads to take, my heart will always know which direction to choose.</p>
+            <p class="you">You. Mickyla Jamelle.</p>
+            <p>Happy 1st monthsary, my love.</p>
+            <p>Thank you for becoming one of the most beautiful parts of my life. May we continue to create memories, grow together, understand each other, and choose one another through every season of life.</p>
+            <p>And if I could make one promise, it would be this: I will never let the beauty of loving you become something I take for granted.</p>
+            <p class="signoff"><strong>Mahal na mahal kita.</strong> ❤️</p>
+          </article>
+        </div></div>
+      </div>
+
+      <div class="proofs">
+        <h3 class="sub-title reveal"><span class="hand">Proof</span> I meant every word</h3>
+        <div class="proof-row">
+          <!-- asset/proofs + asset/picture -->
+          <div class="ph-item reveal from-left"><figure class="polaroid tape" style="--tilt:-2deg">
+            <button class="ph-btn" type="button" data-lb data-group="proof" data-full="site/img/proof-01-lg.jpg" data-caption="The promise I made you — a sacred one">
+              <img src="site/img/proof-01.jpg" width="585" height="900" loading="lazy" decoding="async" alt="Screenshot of the promise message I sent to Mickyla">
+            </button><figcaption>the promise — a sacred one</figcaption></figure></div>
+          <div class="ph-item reveal from-right" style="--rd:.12s"><figure class="polaroid" style="--tilt:2.2deg">
+            <button class="ph-btn" type="button" data-lb data-group="proof" data-full="site/img/moment-03-lg.jpg" data-caption="Printed, kept, and meant">
+              <img src="site/img/moment-03.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Me holding up the printed promise message">
+            </button><figcaption>printed, kept, and meant</figcaption></figure></div>
+        </div>
+      </div>
+      <p class="more-soon reveal"><img class="more-sprout" alt="" width="28" height="28"><span>and more coming soon…</span></p>
+    </section>
+
+    <!-- ============ F · OUR SONG ============ -->
+    <section class="section song" id="song" aria-labelledby="song-title">
+      <div class="section-head">
+        <p class="eyebrow reveal">chapter 04</p>
+        <h2 class="section-title reveal" id="song-title">Our song</h2>
+        <p class="section-lede reveal">Every song I listen to seems to yearn for you, but this one most of all.</p>
+      </div>
+
+      <div class="player reveal" id="player">
+        <div class="disc" aria-hidden="true"><div class="disc-label"><img id="disc-flower" alt=""></div></div>
+        <div class="pl-body">
+          <p class="pl-kicker">now playing · our song</p>
+          <p class="pl-title">Lego House</p>
+          <p class="pl-artist">Ed Sheeran</p>
+          <span class="viz" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <div class="pl-progress">
+            <span class="t-cur" id="t-cur">0:00</span>
+            <input class="range seek" id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Song position">
+            <span class="t-dur" id="t-dur">0:00</span>
+          </div>
+          <div class="pl-controls">
+            <button class="pl-play" type="button" data-play aria-label="Play our song">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>
+            </button>
+            <div class="vol">
+              <button class="pl-mute" type="button" data-mute aria-label="Mute" aria-pressed="false">
+                <svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5l4.5 4V5.5l-4.5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5l4.5 4V5.5l-4.5 4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <input class="range volume" id="volume" type="range" min="0" max="1" step="0.01" value="0.7" aria-label="Volume">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Audio extracted from asset/background and background Music/Ed Sheeran - Lego House (Lyric Video).mp4 -->
+      <p class="more-soon reveal"><img class="more-sprout" alt="" width="28" height="28"><span>and more coming soon…</span></p>
+      <audio id="audio" preload="metadata" loop>
+        <source src="site/audio/lego-house.m4a" type="audio/mp4">
+      </audio>
+    </section>
+
+    <!-- ============ G · THE FINAL PROMISE ============ -->
+    <section class="finale" id="promise" aria-labelledby="promise-title">
+      <div class="finale-text">
+        <p class="eyebrow reveal">and always</p>
+        <h2 class="finale-title reveal" id="promise-title">I don’t simply want to be your last. <em>I want to be part of your lifetime.</em></h2>
+        <p class="finale-line reveal" style="--rd:.3s">If there are countless realms beyond this life, I would still hope to find you in every single one of them.</p>
+        <div class="signature">
+          <p class="hand sig-1 reveal" style="--rd:.2s">Forever choosing you, Mickyla.</p>
+          <p class="sig-2 reveal" style="--rd:.5s">Happy 1st Monthsary, my love.</p>
+          <p class="hand sig-3 reveal" style="--rd:.8s">Mahal na mahal kita. ♡</p>
+        </div>
+      </div>
+      <div class="final-garden" id="final-garden" aria-hidden="true"><div class="grass"></div></div>
+      <footer class="site-foot">
+        <p>Made by hand, one little pixel at a time, for Mickyla Jamelle.</p>
+        <button class="btn btn-ghost" id="replay" type="button">Watch the garden bloom again</button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Floating mini player (keeps the song going while she explores) -->
+  <div class="mini" id="mini" role="group" aria-label="Music">
+    <button class="mini-play" type="button" data-play aria-label="Play our song">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>
+    </button>
+    <a class="mini-info" href="#song"><span class="mini-title">Lego House</span><span class="mini-artist">Ed Sheeran</span></a>
+    <span class="viz viz-sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="mini-bar" aria-hidden="true"><span id="mini-fill"></span></span>
+  </div>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lb-btn lb-close" type="button" aria-label="Close photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lb-stage">
+      <img class="lb-img" alt="">
+      <figcaption><span class="lb-cap"></span><span class="lb-count"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <script src="site/js/sunflower.js"></script>
+  <script src="site/js/main.js"></script>
+</body>
+</html>
